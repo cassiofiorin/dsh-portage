@@ -3,6 +3,24 @@
 Carry a DeepSeek Harness (DSH) home to another computer or operating system — and keep two
 machines in sync **automatically**.
 
+## Why "portage"?
+
+*To portage* (an English verb, also a French word) means to carry a boat or
+canoe and its cargo overland from one body of water to another: when the river
+ends or a waterfall blocks the way, you lift the canoe out, carry it along a
+trail, and set it back down in another river to continue the journey.
+
+That is exactly what this plugin does. The **canoe** is your DSH home (sessions,
+context, attachments, profile config); the **two rivers** are two machines or
+operating systems; the **portage** is carrying your context overland — the ZIP —
+from one machine and setting it back down in the other, so the conversation
+continues where it left off. Hence the opening line: "**Carry** a DeepSeek Harness
+home to another computer…". The name also echoes the Latin root *port-* ("to
+carry"), as in *portable* and *transport*.
+
+> Not related to Gentoo's Portage package manager — the sense here is "carrying
+> the canoe between rivers", not package management.
+
 This host-only bundle registers four tools:
 
 - `portage_export` — pack sessions, workspaces, attachments and profile config into a plain ZIP.
