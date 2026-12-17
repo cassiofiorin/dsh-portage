@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "上下文搬运 (dsh-portage)",
+    "description": "通过一个普通 ZIP 将你的整个 DeepSeek Harness 上下文——会话历史、工作区、附件和 profile 配置——带到另一台计算机或操作系统，并让两台机器自动保持同步：关闭时导出到共享驱动器上一对轮换的归档，启动时导入最新的外来归档并重新映射工作区路径。会话事件历史按字节原样保留，使同一项目在 Linux、Windows 和 macOS 测试机之间保持上下文。",
+    "detail": "docs/DETAIL.md"
+  }
+}

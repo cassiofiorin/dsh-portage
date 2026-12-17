@@ -5,7 +5,19 @@
   "icon": "icon.svg",
   "type": "module",
   "main": "index.js",
-  "private": true,
+  "author": "cassiofiorin",
+  "license": "MIT",
+  "homepage": "https://github.com/cassiofiorin/dsh-portage#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cassiofiorin/dsh-portage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cassiofiorin/dsh-portage/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=24.0.0",
     "dsh": ">=0.3.0-rc.2"
@@ -23,7 +35,9 @@
     "locale",
     "docs",
     "README.md",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE",
+    "COMPATIBILITY.md"
   ],
   "dsh": {
     "bundle": {
@@ -33,12 +47,12 @@
   "keywords": [
     "deepseek-harness",
     "dsh",
+    "dsh-plugin",
     "cordis",
     "plugin",
     "portability",
     "context",
     "backup",
     "sync"
-  ],
-  "license": "MIT"
+  ]
 }
