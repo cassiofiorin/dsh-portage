@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Context Portage (dsh-portage)",
+    "description": "Carry your whole DeepSeek Harness context — session histories, workspaces, attachments and profile configuration — to another computer or operating system through a plain ZIP, and keep two machines in sync automatically: export on close into a rotating pair of shared-drive archives, import the newest foreign archive on startup with workspace path remapping. Session event history is preserved byte-for-byte so the same project keeps its context across Linux, Windows and macOS test machines.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "dsh-portage",
+  "version": "2.0.0",
+  "description": "Carry a DeepSeek Harness home (sessions, workspaces, attachments, profile config) to another computer or operating system through a plain ZIP, and keep two machines in sync automatically: export on close into a rotating pair of shared-drive archives, import the newest foreign archive on startup with workspace path remapping. Preserves conversation context byte-for-byte across machines.",
+  "icon": "icon.svg",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0",
+    "dsh": ">=0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "icon.svg",
+    "locale",
+    "docs",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "portability",
+    "context",
+    "backup",
+    "sync"
+  ],
+  "license": "MIT"
+}

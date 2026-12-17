@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Portabilidade de Contexto (dsh-portage)",
+    "description": "Leve todo o contexto do DeepSeek Harness — histórico das sessões, workspaces, anexos e configuração do perfil — para outro computador ou sistema operacional através de um ZIP comum, e mantenha duas máquinas sincronizadas automaticamente: exporta ao fechar para um par rotativo de arquivos no drive compartilhado, importa o arquivo estrangeiro mais recente ao abrir com remapeamento dos caminhos de workspace. O histórico de eventos das sessões é preservado byte a byte, para que o mesmo projeto mantenha o contexto entre máquinas de teste Linux, Windows e macOS.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+# Host-only bundle: the row loads the package main entry (index.js) as a plain
+# Cordis plugin that registers the portage_export / portage_inspect /
+# portage_import / portage_sync tools and the automatic export-on-close /
+# import-on-startup sync. No browser half is needed.
+- insert:
+    - id: dsh-portage
+      name: dsh-portage

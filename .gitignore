@@ -1,0 +1,15 @@
+# Runtime output — real DSH home archives (private session data). Never commit.
+portage-exports/
+portage-imports/
+portage-backups/
+*.zip
+
+# Dependencies / build
+node_modules/
+dist/
+
+# Test artifacts / OS noise
+.tmp-pt-*
+.DS_Store
+Thumbs.db
+*.log
